@@ -1,0 +1,8 @@
+A versão iterativa seria melhor se a árvore fosse muito grande,
+porque a recursiva ocupa a pilha de chamadas e poderia dar StackOverflow.
+Mas como nesse trabalho a árvore é pequena e o foco é entender o conceito
+de remoção e do sucessor, achei que a clareza do código compensou bem mais
+do que essa preocupação com desempenho.
+
+No fim das contas, a versão recursiva ficou curta, fácil de ler e funcionou
+direitinho nos três casos pedidos (folha, um filho e dois filhos).
